@@ -1,6 +1,7 @@
 ---
 layout: single
 title: "About Me"
+seo_title: "Seungeui Byun (변승의) - Korea University"
 permalink: /
 author_profile: true
 ---

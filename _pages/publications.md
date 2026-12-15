@@ -1,6 +1,7 @@
 ---
 permalink: /publications/
 title: "Publications"
+description: "Conference papers by Seungeui Byun (변승의) and collaborators on wireless communications, quantum networks, and machine learning."
 toc: false
 toc_sticky: true
 toc_label: "PUB"

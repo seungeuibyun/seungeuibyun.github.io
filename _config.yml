@@ -17,13 +17,13 @@ remote_theme           : "mmistakes/minimal-mistakes"
 minimal_mistakes_skin    : "my_skin" # "air", "aqua", "contrast", "dark", "dirt", "neon", "mint", "plum", "sunrise"
 
 # Site Settings
-locale                   : "en-EN"
+locale                   : "en-KR"
 rtl                      : false # true, false (default) # turns direction of the page into right to left for RTL languages
 title                    : "Seungeui Byun"
 title_separator          : "-"
 subtitle                 : 변승의 #"Seungeui Byun" # site tagline that appears below site title in masthead
 name                     : "Seungeui Byun"
-description              : "A website for my portfolio."
+description              : "Seungeui Byun (변승의) is a graduate student at Korea University (고려대학교) interested in message passing algorithms, machine learning, and quantum computing."
 url                      : "https://seungeuibyun.github.io"
 baseurl                  : # the subpath of your site, e.g. "/blog"
 repository               : "https://github.com/seungeuibyun/seungeuibyun.github.io"
@@ -103,7 +103,10 @@ og_image                 : # Open Graph/Twitter default site image
 social:
   type                   : # Person or Organization (defaults to Person)
   name                   : # If the user or organization name differs from the site's name
-  links: # An array of links to social media profiles
+  alternate_name         : "변승의"
+  links:
+    - "https://github.com/seungeuibyun"
+    - "https://www.linkedin.com/in/seungeui-byun-5b02881b8/"
 
 # Analytics
 analytics:
@@ -242,10 +245,6 @@ collections:
     permalink: /archives/:title/
 
 
-# Pagination with jekyll-paginate
-paginate: 5 # amount of posts to show
-paginate_path: /page:num/
-
 # Pagination with jekyll-paginate-v2
 # See https://github.com/sverrirs/jekyll-paginate-v2/blob/master/README-GENERATOR.md#site-configuration
 #   for configuration details
@@ -324,6 +323,16 @@ compress_html:
 
 # Defaults
 defaults:
+  # Only list the CV linked from the navigation in the sitemap.
+  - scope:
+      path: "assets/SeungeuiByun_CurriculumVitae.pdf"
+    values:
+      sitemap: false
+  - scope:
+      path: "assets/SeungeuiByun_CurriculumVitae1.pdf"
+    values:
+      sitemap: false
+
   # _posts
   - scope:
       path: ""

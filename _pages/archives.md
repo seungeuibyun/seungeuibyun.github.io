@@ -1,6 +1,7 @@
 ---
 permalink: /archives/
 title: "Archives"
+description: "Seungeui Byun’s notes on estimation and optimization, including maximum likelihood, maximum a posteriori estimation, and particle swarm optimization."
 author_profile: true
 layout: single
 ---
